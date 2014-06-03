@@ -27,5 +27,4 @@ Python
 ----
 1. Confirm opts parses statement
 1. Folder directory naming
-1. Can i create folders, do all modules have write permission within users folders
-1. Can i create folders, do all modules have write permission within users folders
+1. Can i create folders, do all modules have write permission within users folders?

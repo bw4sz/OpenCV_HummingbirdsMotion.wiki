@@ -7,9 +7,6 @@ Welcome to the OpenCV_HummingbirdsMotion wiki!
 
 Here i'm keeping track of steps needed to get the MotionMeerkat module on to the bisque platform
 
-To do
-=========
-
 Engine server
 -------------
 

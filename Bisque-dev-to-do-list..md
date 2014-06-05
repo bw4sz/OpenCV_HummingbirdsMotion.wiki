@@ -8,11 +8,11 @@ To do
 Engine server
 -------------
 
-1. Connect to atmosphere node
-1. General review of the flow ( xml -> runtime -> python)
-1. Initialize local instant of engine server 
-1. Example test run using engine server
-1. Where are error files saved?
+- [] Connect to atmosphere node
+- [] General review of the flow ( xml -> runtime -> python)
+- [] Initialize local instant of engine server 
+    - [] Example test run using engine server
+    - [] Where are error files saved?
 
 XML
 -------

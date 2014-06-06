@@ -1,5 +1,9 @@
 Welcome to the OpenCV_HummingbirdsMotion wiki!
 
+
+remove .sh
+
+
 Task List
 ====
 

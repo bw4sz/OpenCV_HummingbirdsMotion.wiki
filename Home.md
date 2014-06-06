@@ -3,6 +3,7 @@ Welcome to the OpenCV_HummingbirdsMotion wiki!
 
 remove .sh
 
+opts parse statement to define arguments!
 
 Task List
 ====

@@ -1,6 +1,6 @@
-Welcome to the MotionMeerkat wiki!
+# Welcome to the MotionMeerkat wiki!
 
-First Install
+## First Install
 
-Parameters
+## Parameters
 

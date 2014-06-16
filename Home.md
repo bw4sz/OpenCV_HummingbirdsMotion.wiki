@@ -1,7 +1,31 @@
 # Welcome to MotionMeerkat!
 ![](https://raw.githubusercontent.com/bw4sz/OpenCV_HummingbirdsMotion/master/Bisque_Dev/public/thumbnail.png)
 
-## First Install
+# First Install
 
-## Parameters
-=100x20
+#Parameters
+### 'batch' run or single 'file'
+  * If you have a directory of videos, type 'batch', if you are running one video type 'file'
+
+### Enter Video input
+  * If you are running a single file, enter the full path to the video. Convert all \ slashes to / slashes in path name. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
+C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
+
+###File Destination Folder
+ * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents".
+
+### Adapt the motion sensitivity based on hitrate: 
+This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
+
+### Accumulated averaging sensitivity:
+The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
+
+### 6. Threshold
+This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). A default
+
+# ## Parameter Recommendations
+For each video, motion detection is a combination of background averaging, thresholding and minimum size. Due to the wide use of video technology, it is not possible to declare an optimal set of parameters for all use cases. When selecting an accAvg value, user should balance the variable nature of the background (increased accAvg) with time investment to review false positive frames (decreased accAvg). In the test videos, an adaptive averaging setting of 0.35 was appropriate for most backgrounds. When selecting a threshold value, the user should consider the speed of movement of their target organisms. A threshold of 50 was sufficient to capture birds, fish, and sharks (Appendix D), but very slow moving animals may be missed. For example, during the underwater bait cam (Table 1), a large crab entered and remained in the frame for 5 minutes. At higher threshold levels, the crab began to dissolve into the background because it moved slowly compared to the background. 
+Increasing frame rate of a camera will also affect the threshold parameter. There will be more movement in the same scene at 25 fps as compared to 60 fps. In general, users should not automatically choose the highest resolution, since there are many more frames per motion events. The minimum size of contours was held constant at 0.001% of the frame across all images. Users should increase this parameter cautiously, remembering that at high frame rates, only portions of the animal may move each frame, and therefore the minimum size of the movement contour is not analogous to the minimum size of the desired target. 
+
+
+ 

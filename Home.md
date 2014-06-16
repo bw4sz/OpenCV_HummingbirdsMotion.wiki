@@ -1,5 +1,5 @@
 # Welcome to MotionMeerkat!
-![](https://raw.githubusercontent.com/bw4sz/OpenCV_HummingbirdsMotion/master/Bisque_Dev/public/thumbnail.png) =250x)
+![]https://raw.githubusercontent.com/bw4sz/OpenCV_HummingbirdsMotion/master/Bisque_Dev/public/thumbnail.png))=250x
 
 ## First Install
 

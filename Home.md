@@ -45,5 +45,6 @@ For each video, motion detection is a combination of background averaging, thres
 * When selecting a threshold value, the user should consider the speed of movement of their target organisms. A threshold of 50 was sufficient to capture birds, fish, and sharks, but very slow moving animals may be missed. For example, during the underwater bait cam (Table 1), a large crab entered and remained in the frame for 5 minutes. At higher threshold levels, the crab began to dissolve into the background because it moved slowly compared to the background. 
 * Increasing frame rate of a camera will also affect the threshold parameter. There will be more movement in the same scene at 25 fps as compared to 60 fps. In general, users should not automatically choose the highest resolution, since there are many more frames per motion events. The minimum size of contours was held constant at 0.001% of the frame across all images. Users should increase this parameter cautiously, remembering that at high frame rates, only portions of the animal may move each frame, and therefore the minimum size of the movement contour is not analogous to the minimum size of the desired target. 
 
+##Don't see a feature? Request it for version 2.0 here
 
- 
+https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6 

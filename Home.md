@@ -3,7 +3,7 @@
 
 ## What is MotionMeerkat?
 
-MotionMeerkat is an open source tool designed to find candidate motion events inside video streams?
+MotionMeerkat is an open source tool designed to find candidate motion events inside video streams.
 
 ## Who should use MotionMeerkat?
 

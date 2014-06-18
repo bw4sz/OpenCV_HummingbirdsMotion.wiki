@@ -1,6 +1,25 @@
 # Welcome to MotionMeerkat!
 ![](https://raw.githubusercontent.com/bw4sz/OpenCV_HummingbirdsMotion/master/Bisque_Dev/public/thumbnail.png)
 
+# What is MotionMeerkat?
+
+MotionMeerkat is an open source tool designed to find candidate motion events inside video streams?
+
+# Who should use MotionMeerkat
+
+Anyone! This tool was made for terrestrial and marine ecologists who are sick of reviewing hours of video data.
+
+# Where can I download MotionMeerkat?
+http://benweinstein.weebly.com/motionmeerkat.html
+MotionMeerkat is a python executable for windows. Source code can be runfrom this github repository, see installation instructions in the Readme. 
+
+# How does MotionMeerkat work? 
+
+MotionMeerkat uses the opencv and ffmpeg python libraries to detect motin using foreground detection. For more examples type opencv motion into youtube! Lots of cool uses out there.
+
+# What does MotionMeerkat not do?
+
+The program is not a miracle. If you cannot see your organism in the image, it will not find it. If your organism does not move it will not find it. 
 
 #Parameters
 ### 'batch' run or single 'file'

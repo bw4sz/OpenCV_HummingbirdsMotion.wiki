@@ -24,7 +24,9 @@ The program is not a miracle. If you cannot see your organism in the image, it w
 
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
-#Parameters
+#How to use MotionMeerkat
+
+## Parameters
 ### 'batch' run or single 'file'
   * If you have a directory of videos, type 'batch', if you are running one video type 'file'
 

@@ -19,6 +19,7 @@ Please note that none of the --arguments are on seperate lines, its just an effe
 
 ###Optional Arguments and Default (given in parenthesis)
 
+`
 optional arguments:
 
   -h, --help            show this help message and exit
@@ -40,3 +41,4 @@ optional arguments:
   --frame_rate FRAME_RATE
                         frames per second
   --set_ROI SET_ROI     Set region of interest?
+`

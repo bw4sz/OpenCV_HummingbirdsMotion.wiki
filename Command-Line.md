@@ -19,38 +19,34 @@ Please note that none of the --arguments are on seperate lines, its just an effe
 
 ###Optional Arguments and Default (given in parenthesis)
 
-`
-optional arguments:
-
 *   -h, --help            show this help message and exit
 
-*   --runtype RUNTYPE     Batch or single file
+*   --runtype  ("file"):  Batch or single file
 
-*   --batchpool BATCHPOOL run directory of videos
+*   --batchpool:  run directory of videos
 
-*   --inDEST INDEST       path of single video
+*   --inDEST  (**required**) path of single video
 
-*   --fileD FILED         output directory
+*   --fileD  (**required**) output directory
 
-*   --adapt ADAPT         Adaptive background averaging
+*   --adapt: (False): Adaptive background averaging?
 
-*   --accAvg ACCAVG       Fixed background averaging rate
+*   --accAvg (0.35): Fixed background averaging rate
 
-*   --frameHIT FRAMEHIT   expected percentage of motion frames
+*   --frameHIT (0.01): expected percentage of motion frames
 
-*   --floorvalue FLOORVALUE minimum background averaging
+*   --floorvalue (0.05): minimum background averaging
 
-*   --threshT THRESHT     Threshold of movement
+*   --threshT (50): Threshold of movement
 
-*   --minSIZE MINSIZE     Minimum size of contour
+*   --minSIZE (0.001): Minimum size of contour
 
-*   --burnin BURNIN       Delay time
+*   --burnin (0): Delay time
 
-*   --frameSET FRAMESET   Set frame_rate?
+*   --frameSET (False): Set frame_rate?
 
-*   --plotwatcher         Camera was a plotwatcher?
+*   --plotwatcher (False): Camera was a plotwatcher?
 
-*   --frame_rate FRAME_RATE frames per second
+*   --frame_rate: frames per second
 
-*   --set_ROI SET_ROI     Set region of interest?
-`
+*   --set_ROI (False): Set region of interest?

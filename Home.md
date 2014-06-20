@@ -24,12 +24,6 @@ The program is not a miracle. If you cannot see your organism in the image, it w
 
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
-#How to use MotionMeerkat
-
-
-##Don't see a feature? Request it for version 2.0
-
-https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6 
 
 # Common Errors
 * The most common error is that the file path does not exist. Remember to change the slashes!
@@ -45,5 +39,4 @@ decode_slice_header error and missing reference picture. This is a side error an
 
 Depending on your Windows settings, you may not have write access to your "My Documents" save on C:/ drive to be sure, outside the user folder.
 
-*
 

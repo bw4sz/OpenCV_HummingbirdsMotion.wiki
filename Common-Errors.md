@@ -1,0 +1,13 @@
+# Common Errors
+* The most common error is that the file path does not exist. Remember to change the slashes!
+
+Paths should look like this:
+C:/Users/Ben/Documents/OpenCV_HummingbirdsMotion/testing/plotwatcherTest.tlv
+
+For videos that have been altered or compressed, you may get alot of red text with errors like:
+
+decode_slice_header error and missing reference picture. This is a side error and does not effect motion detection.
+
+* Access is denied
+
+Depending on your Windows settings, you may not have write access to your "My Documents" save on C:/ drive to be sure, outside the user folder.

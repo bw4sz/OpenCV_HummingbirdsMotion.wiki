@@ -24,3 +24,6 @@ The program is not a miracle. If you cannot see your organism in the image, it w
 
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
+### How should i cite MotionMeerkat
+
+MotionMeerkat is currently in review at Methods in Ecology and Evolution. Please contact the author for update. 

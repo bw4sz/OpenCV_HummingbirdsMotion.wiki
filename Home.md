@@ -26,41 +26,6 @@ https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
 #How to use MotionMeerkat
 
-## Parameters
-### 'batch' run or single 'file'
-  * If you have a directory of videos, type 'batch', if you are running one video type 'file'
-
-### Enter Video input
-  * If you are running a single file, enter the full path to the video. Convert all \ slashes to / slashes in path name. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
-C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
-
-### File Destination Folder
- * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents".
-
-### Adapt the motion sensitivity based on hitrate: 
-This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
-
-### Accumulated averaging sensitivity (0.35):
-The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
-
-### Threshold (50)
-This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement)
-
-### Minimum motion contour size (0.001)
-This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations below. Higher values remove contour objects which do not meet the minimum size. 
-
-###Burn In (0)
-A delay in starting the motion detection. Often useful to ignore camera setup or deployement. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
-
-### Set frame rate in frames per second ('y'es or 'n'o)
-The majority of cameras have encoded frame rates that are read directly by MotionMeerkat. However, i find that many users compress,alter, or otherwise save their video files in such a way that it breaks the metadata. To ensure best performance, please include the frame_rate of the camera setting. If 'n' MotionMeerkat will attempt to read metadata. 
-
-### Does this video come from a plotwatcher camera
-Time-lapse cameras pose slightly different problems, and this popular product (http://day6outdoors.com/) has its own special settings. Depending on your use, it may be a good hardware option.
-
-###Subsect the image by selecting a region of interest? ('y'es or 'n'o) 
-If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.
-
 # Parameter Recommendations
 For each video, motion detection is a combination of background averaging, thresholding and minimum size. Due to the wide use of video technology, it is not possible to declare an optimal set of parameters for all use cases. 
 

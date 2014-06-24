@@ -4,9 +4,10 @@
 Paths should look like this:
 C:/Users/Ben/Documents/OpenCV_HummingbirdsMotion/testing/plotwatcherTest.tlv
 
-For videos that have been altered or compressed, you may get alot of red text with errors like:
+* For videos that have been altered or compressed, you may get alot of red text with errors like:
 
 decode_slice_header error and missing reference picture. This is a side error and does not effect motion detection.
+or [h264 @ 035366e0] no frame!
 
 * Access is denied
 

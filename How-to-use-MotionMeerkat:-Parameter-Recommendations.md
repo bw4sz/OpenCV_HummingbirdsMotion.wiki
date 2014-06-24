@@ -1,4 +1,9 @@
-# Parameter Recommendations
+
+#Getting Started
+
+In general, my recommendation is to start out slowly and get used to how your system works with MotionMeerkat's parameters. Decreasing the accAvg accumulation averaging increases sensitivity to motion, so a starting value of 0.2 would be very conservative. Similarity thresholding ranges from 0 - 255. A starting value of 20 would be a conservative start. Depending on your study system a minumum contour area (minSIZE) of 0.0001 would be a pretty conservative start. From here, you can begin to see how many frames are returned. As each of these parameters are made more stringent fewer frames will be returned, and you'll get the most out of MotionMeerkat. I've considered making a sensitivity analysis setting that loops through a sample video and creates graphs letting the user know the effect of each parameter. [Let me know](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6) if this would be a important feature for version 2.0
+ 
+# Optimal Parameter Recommendations
 For each video, motion detection is a combination of background averaging, thresholding and minimum size. Due to the wide use of video technology, it is not possible to declare an optimal set of parameters for all use cases. 
 
 * When selecting an accAvg value, user should balance the variable nature of the background (increased accAvg) with time investment to review false positive frames (decreased accAvg). In the test videos, an adaptive averaging setting of 0.35 was appropriate for most backgrounds. 

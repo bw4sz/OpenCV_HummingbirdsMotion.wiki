@@ -24,6 +24,14 @@ The program is not a miracle. If you cannot see your organism in the image, it w
 
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
-### How should i cite MotionMeerkat
+### How should i cite MotionMeerkat?
 
 MotionMeerkat is currently in review at Methods in Ecology and Evolution. Please contact the author for update. 
+
+## Where can i get a test video?
+All installation of MotionMeerkat come with a very short test video, and be found: 
+C:\Program Files (x86)\MotionMeerkat\data
+
+A much larger test video (2.4 GB) is available here:
+
+Both of these videos come from a plotwatcher time lapse camera and should be set to y (yes) in that option. 

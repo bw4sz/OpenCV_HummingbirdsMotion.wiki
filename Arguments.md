@@ -14,8 +14,8 @@ This is a 'y'es or 'n'o question asking whether you want to provide a expected h
 ### Accumulated averaging sensitivity (0.35):
 The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
 
-### Threshold (50)
-This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement)
+### Threshold (20)
+This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds, and faster (terrestrial) objects tend to be higher (100). It also depends on the complexity of the background. 
 
 ### Minimum motion contour size (0.001)
 This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations below. Higher values remove contour objects which do not meet the minimum size. 

@@ -28,7 +28,7 @@ https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
 MotionMeerkat is currently in review at Methods in Ecology and Evolution. Please contact the author for update. 
 
-## Where can i get a test video?
+### Where can i get a test video?
 All installation of MotionMeerkat come with a very short test video, and be found: 
 C:\Program Files (x86)\MotionMeerkat\data
 

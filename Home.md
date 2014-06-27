@@ -32,6 +32,6 @@ MotionMeerkat is currently in review at Methods in Ecology and Evolution. Please
 All installation of MotionMeerkat come with a very short test video, and be found: 
 C:\Program Files (x86)\MotionMeerkat\data
 
-A much larger test video (2.4 GB) is available here:
+A much larger test video (2.4 GB) is available [here](https://www.dropbox.com/s/g8ridf9h9aj14d5/130710AA.TLV) 
 
 Both of these videos come from a plotwatcher time lapse camera and should be set to y (yes) in that option. 

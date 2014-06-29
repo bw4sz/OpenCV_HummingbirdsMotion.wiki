@@ -32,6 +32,11 @@ Time-lapse cameras pose slightly different problems, and this popular product (h
 ###Subsect the image by selecting a region of interest? ('y'es or 'n'o) 
 If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.
 
+###Downsample frame rate by scanning X frames (0)
+
+This is an important consideration for any video. While we all love glossy video data taken at HD frame_rates(often 30 fps and higher), this is a ton of data! Indeed the entire point of motionMeerkat is that events of interest are rare. For this reason it is often extremely prudent to scan for motion by jumping frames, and then computing every frame once motion is found. The downsampling arguments takes in an integer for how many frames to skip. For example is i entered 5, MotionMeerkat would skip five frames for every 1 it analyzed. Once it found motion, it would analyze the next frame without skipping. This will greatly reduce computational time. This takes advantage of the fact that the vast majority of events occur in runs, where there will be many no motion frames, and suddenly motion frames all together.
+ 
+
 ## New Features!
 
 ### Make a video from the input file? ('y'es or 'n'o)

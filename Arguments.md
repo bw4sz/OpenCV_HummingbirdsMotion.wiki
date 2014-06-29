@@ -32,15 +32,21 @@ Time-lapse cameras pose slightly different problems, and this popular product (h
 ###Subsect the image by selecting a region of interest? ('y'es or 'n'o) 
 If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.
 
-###Downsample frame rate by scanning X frames (0)
-
-This is an important consideration for any video. While we all love glossy video data taken at HD frame_rates(often 30 fps and higher), this is a ton of data! Indeed the entire point of motionMeerkat is that events of interest are rare. For this reason it is often extremely prudent to scan for motion by jumping frames, and then computing every frame once motion is found. The downsampling arguments takes in an integer for how many frames to skip. For example is i entered 5, MotionMeerkat would skip five frames for every 1 it analyzed. Once it found motion, it would analyze the next frame without skipping. This will greatly reduce computational time. This takes advantage of the fact that the vast majority of events occur in runs, where there will be many no motion frames, and suddenly motion frames all together. Of course, any events within the skip frames will be missed entirely. For example, if you had a frame rate of 30 frames per second, and you were skipping every 2 frames, any motion event that occurred at less than a 1/15 of a second would be missed (though i'd venture this is very few recognizable events). The user should be aware that this setting interacts with the other motion filters. By making the video more choppy (reducing the frame rate), the same events have MORE motion per frame. Therefore there will be on average more motion in the video. Consequently as you increase the number of frames skipped, one should (gently) increase the accAvg and/or the threshold for movement. The minSIZE should be much less effected.  
- 
 
 ## New Features!
 
+###Version 1.2
 ### Make a video from the input file? ('y'es or 'n'o)
 At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS)
+
+###Version 1.4
+###Downsample frame rate by scanning X frames (0)
+
+This is an important consideration for any video. While we all love glossy video data taken at HD frame_rates(often 30 fps and higher), this is a ton of data! Indeed the entire point of motionMeerkat is that events of interest are rare. For this reason it is often extremely prudent to scan for motion by jumping frames, and then computing every frame once motion is found. The downsampling arguments takes in an integer for how many frames to skip. For example if i entered 5, MotionMeerkat would skip five frames for every 1 it analyzed. Once it found motion, it would analyze the next frame without skipping. This will greatly reduce computational time. 
+
+This takes advantage of the fact that the vast majority of events occur in runs, where there will be many no motion frames, and suddenly motion frames all together. Of course, any events within the skip frames will be missed entirely. For example, if you had a frame rate of 30 frames per second, and you were skipping every 2 frames, any motion event that occurred at less than a 1/15 of a second would be missed (though i'd venture this is very few recognizable events). The user should be aware that this setting interacts with the other motion filters. By making the video more choppy (reducing the frame rate), the same events have MORE motion per frame. Therefore there will be on average more motion in the video. Consequently as you increase the number of frames skipped, one should (gently) increase the accAvg and/or the threshold for movement. The minSIZE should be much less effected.  
+ 
+
 ##Don't see a feature? Request it for version 2.0
 
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6 

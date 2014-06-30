@@ -1,4 +1,4 @@
-## MotionMeerkat can be run in the cmd line (version to be released)
+## MotionMeerkat can be run in the cmd line
 
 You can make a .bat script ([example here](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/blob/master/cmdline.bat)) that shows how MotionMeerkat can be utilized in a pipeline or direct command line experience. For comfortable command line users, this will greatly reduce the amount of typing needed.
 

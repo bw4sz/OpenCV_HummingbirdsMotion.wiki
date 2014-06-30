@@ -36,8 +36,8 @@ If you want MotionMeerkat to scan just one part of the image, enter 'y', and the
 ## New Features!
 
 ###Version 1.2
-### Make a video from the input file? ('y'es or 'n'o)
-At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS)
+### Output images as 'frames', 'video' or 'both'. 
+If both, At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS). I'm still testing 'video' only, to delete the frames. The frames still need to be written to file. Please note that choosing video or both will add a bit of time as video is encoded. 
 
 ###Version 1.4
 ###Downsample frame rate by scanning X frames (0)

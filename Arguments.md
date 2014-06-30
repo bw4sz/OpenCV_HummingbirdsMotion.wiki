@@ -21,7 +21,7 @@ This threshold parameter provides a filter to remove small movements. It ranges 
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1% of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter.
 
 ###Burn In (0)
-A delay in starting the motion detection. Often useful to ignore camera setup or deployement. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
+A delay in starting the motion detection. Often useful to ignore camera setup or deployment. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
 
 ### Set frame rate in frames per second ('y'es or 'n'o)
 The majority of cameras have encoded frame rates that are read directly by MotionMeerkat. However, i find that many users compress,alter, or otherwise save their video files in such a way that it breaks the metadata. To ensure best performance, please include the frame_rate of the camera setting. If 'n' MotionMeerkat will attempt to read metadata. 

@@ -12,3 +12,5 @@ or [h264 @ 035366e0] no frame!
 * Access is denied
 
 Depending on your Windows settings, you may not have write access to your "My Documents" save on C:/ drive to be sure, outside the user folder.
+
+MotionMeerkat will stay open briefly after the run is doen and report run statistics. These stats, as well as the log file of the time of each frame, is available in the folder where the ouput is tsotred

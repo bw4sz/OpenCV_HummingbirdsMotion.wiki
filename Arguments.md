@@ -17,8 +17,8 @@ The accAvg parameter controls the background image (see paper). This background 
 ### Threshold (20)
 This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds, and faster (terrestrial) objects tend to be higher (100). It also depends on the complexity of the background. 
 
-### Minimum motion contour size (0.001)
-This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations below. Higher values remove contour objects which do not meet the minimum size. 
+### Minimum motion contour size (0.1)
+The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1% of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter.
 
 ###Burn In (0)
 A delay in starting the motion detection. Often useful to ignore camera setup or deployement. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 

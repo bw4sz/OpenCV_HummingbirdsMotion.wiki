@@ -56,3 +56,5 @@ Please note that none of the --arguments are on seperate lines, its just an effe
 *   --set_ROI (False): Set region of interest?
 
 *   --ROI_include: Set region of interest to 'include' or 'exclude' ('include')
+
+*   --makeVID: Designate output format: 'video', 'frames', 'both'

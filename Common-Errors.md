@@ -1,5 +1,7 @@
 # Common Errors
-* The most common error is that the file path does not exist. Remember to change the slashes!
+* The most common error is that the file path does not exist. 
+
+Depending on your exact operating system setup, you may need to change \ to / slashes. Try this first!
 
 Paths should look like this:
 C:/Users/Ben/Documents/OpenCV_HummingbirdsMotion/testing/plotwatcherTest.tlv

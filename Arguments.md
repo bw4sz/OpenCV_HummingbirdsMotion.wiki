@@ -2,7 +2,7 @@
   * If you have a directory of videos, type 'batch', if you are running one video, type 'file'
 
 ### Enter Video input
-  * If you are running a single file, enter the full path to the video. Convert all \ slashes to / slashes in path name. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
+  * If you are running a single file, enter the full path to the video. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
 C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
 
 ### File Destination Folder

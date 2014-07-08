@@ -16,3 +16,7 @@ or [h264 @ 035366e0] no frame!
 Depending on your Windows settings, you may not have write access to your "My Documents" save on C:/ drive to be sure, outside the user folder.
 
 **MotionMeerkat will stay open briefly after the run is done and report run statistics. These stats, as well as the log file of the time of each frame, is available in the folder where the output is stored.**
+
+**Video Writing
+
+The video writing feature was an addition requested by users wanting to interface with other programs such as EventMeasure. It still has a couple small issues. The frame rates don't seem to be well matched, such that the  output frame rate is faster than the input. Since most of this is used in a frame by frame setting either way, and that most video players can slow down the image, this has not been a high priority for debugging, but please let me know if it poses a problem and i'll have another look at it. It seems especially pronounced on DIY cameras that lack any metadata. 

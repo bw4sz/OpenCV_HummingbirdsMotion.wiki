@@ -4,7 +4,7 @@
 
 ### What is MotionMeerkat?
 
-MotionMeerkat is an open source tool designed to find candidate motion events inside video streams.
+MotionMeerkat is an open source tool designed to find candidate motion events inside video streams.It also provides basic semantic information about objects including time stamp and x,y coordinates within the frame.
 
 ### Who should use MotionMeerkat?
 
@@ -16,11 +16,11 @@ MotionMeerkat is a python executable for windows. Source code can be run from th
 
 ### How does MotionMeerkat work? 
 
-MotionMeerkat uses the opencv and ffmpeg python libraries to detect motion using foreground detection. For more examples type opencv motion into youtube! Lots of cool uses out there.
+MotionMeerkat uses the opencv and ffmpeg python libraries to detect motion using foreground detection followed by contour analysis. For more examples type opencv motion into youtube! Lots of cool uses out there.
 
 ### What does MotionMeerkat not do?
 
-The program is not a miracle. If you cannot see your organism in the image, it will not find it. If your organism does not move, MotionMeerkat will not find it. Additional features in the computer vision realm, such as segmentation counting and object tracking could be a added in new versions. If you have ideas about features you'd like to see, let me know:
+The program is not a miracle. If you cannot see your organism in the image, it will not find it. If your organism does not move, MotionMeerkat will not find it. Additional features in the computer vision realm, such as segmentation counting and multi-object tracking could be a added in new versions. If you have ideas about features you'd like to see, let me know:
 
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
@@ -34,4 +34,4 @@ C:\Program Files (x86)\MotionMeerkat\data
 
 A much larger test video (2.4 GB) is available [here](https://www.dropbox.com/s/g8ridf9h9aj14d5/130710AA.TLV) 
 
-Both of these videos come from a plotwatcher time lapse camera and should be set to y (yes) in that option. 
+Both of these videos come from a plotwatcher time lapse camera and should be set to 'y' (yes) in that option. 

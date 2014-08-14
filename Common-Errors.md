@@ -3,12 +3,10 @@
 
 Depending on your exact operating system setup, you may need to change \ to / slashes. Try this first!
 
-Paths should look like this:
-C:/Users/Ben/Documents/OpenCV_HummingbirdsMotion/testing/plotwatcherTest.tlv
 
 * For videos that have been altered or compressed, you may get alot of red text with errors like:
 
-decode_slice_header error and missing reference picture. This is a side error and does not effect motion detection.
+decode_slice_header error and missing reference picture. *This is a side error and does not effect motion detection.*
 or [h264 @ 035366e0] no frame!
 
 * Access is denied
@@ -16,6 +14,9 @@ or [h264 @ 035366e0] no frame!
 Depending on your Windows settings, you may not have write access to your "My Documents" save on C:/ drive to be sure, outside the user folder.
 
 **MotionMeerkat will stay open briefly after the run is done and report run statistics. These stats, as well as the log file of the time of each frame, is available in the folder where the output is stored.**
+
+**Command Line
+The most common mistake is not invoking the system arguement to make motion_dev.exe available. Another common error is to not use quotes when supplying a file name, this cause the C:/MotionMeerkat to be read as two seperate words, use "C:\MotionMeerkat\"
 
 **Video Writing
 

@@ -47,9 +47,9 @@ The parse_args() method allows long options to be abbreviated to a prefix, if th
 
 *   --floorvalue (0.05): minimum background averaging
 
-*   --threshT (40): Threshold of movement
+*   --threshT (30): Threshold of movement
 
-*   --minSIZE (0.001): Minimum size of contour
+*   --minSIZE (0.15): Minimum size of contour
 
 *   --burnin (0): Delay time
 

@@ -14,7 +14,10 @@ motion_dev.exe --inDEST "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/test
 In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv and the output directory of jpegs should go to C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/. Everything else was held at the default. 
 
 Please note that none of the --arguments are on seperate lines, its just an effect of the text editor.
-Instead of using the 'n'o or 'y'es syntax, please use the direct True or False more akin to normal programming languages.
+
+**True/False Arguments**
+Instead of using the 'n'o or 'y'es syntax, please use the direct flags, so to set plotwatcher=True just set the flag --plotwatcher
+i.e motion_dev.exe --plotwatcher is all defaults but plotwatcher set to true!
 
 
 ***Please note that file paths for both input and output need to be in quotes*** so that the drive (eg. C:\) is not parsed!
@@ -44,7 +47,7 @@ The parse_args() method allows long options to be abbreviated to a prefix, if th
 
 *   --floorvalue (0.05): minimum background averaging
 
-*   --threshT (20): Threshold of movement
+*   --threshT (40): Threshold of movement
 
 *   --minSIZE (0.001): Minimum size of contour
 

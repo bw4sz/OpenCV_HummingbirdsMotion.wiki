@@ -25,9 +25,11 @@ This is a 'y'es or 'n'o question asking whether you want to provide a expected h
 
 If adapt is y:
 
-* ###"Expected percentage of frames with motion (decimal 0.01): This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
+* ###"Expected percentage of frames with motion (decimal 0.01): 
+This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
 
-* ### "Minimum allowed sensitivity (0.05):\n": Using adaptive accAvg, the sensitivity cannot be negative, and a minimum value is needed
+* ### "Minimum allowed sensitivity (0.05):\n": 
+Using adaptive accAvg, the sensitivity cannot be negative, and a minimum value is needed
 
 ###Burn In (0)
 A delay in starting the motion detection. Often useful to ignore camera setup or deployment. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 

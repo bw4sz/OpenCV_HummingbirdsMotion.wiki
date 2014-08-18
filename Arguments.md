@@ -1,3 +1,5 @@
+Here are the current arguments for MotionMeerkat 1.5. Arguments are broken into two sections. Additional options are shown is using selects 'y'. Defaults are in parenthesis, and are selected by hitting enter.
+
 ### 'batch' run or single 'file' (file)
   * If you have a directory of videos, type 'batch', if you are running one video, type 'file'
 
@@ -8,9 +10,6 @@ C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/
 
-### Adapt the motion sensitivity based on hitrate (n): 
-This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
-
 ### Accumulated averaging sensitivity (0.35):
 The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
 
@@ -19,6 +18,16 @@ This threshold parameter provides a filter to remove small movements. It ranges 
 
 ### Minimum motion contour size (0.15)
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1% of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter.
+
+**Advanced Options**
+### Adapt the motion sensitivity based on hitrate (n): 
+This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
+
+If adapt is y:
+
+* ###"Expected percentage of frames with motion (decimal 0.01): This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
+
+* ### "Minimum allowed sensitivity (0.05):\n": Using adaptive accAvg, the sensitivity cannot be negative, and a minimum value is needed
 
 ###Burn In (0)
 A delay in starting the motion detection. Often useful to ignore camera setup or deployment. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
@@ -32,9 +41,6 @@ Time-lapse cameras pose slightly different problems, and this popular product (h
 ###Subsect the image by selecting a region of interest? (n) 
 If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.
 
-### Output images as 'frames', 'video' or 'both' ('frames') 
-If both, At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS). I'm still testing 'video' only, to delete the frames, let me know if there are issues with codecs and playing in other media players. The frames still need to be written to file. Please note that choosing video or both will add a bit of time as video is encoded. 
-
 ###Downsample frame rate by scanning X frames (0)
 
 This is an important consideration for any video. While we all love glossy video data taken at HD frame_rates(often 30 fps and higher), this is a ton of data! Indeed the entire point of motionMeerkat is that events of interest are rare. For this reason it is often extremely prudent to scan for motion by jumping frames, and then computing every frame once motion is found. The downsampling arguments takes in an integer for how many frames to skip. For example if i entered 5, MotionMeerkat would skip five frames for every 1 it analyzed. Once it found motion, it would analyze the next frame without skipping. This will greatly reduce computational time. 
@@ -47,7 +53,12 @@ Videos often have a single object that moves consistently throughout the stream.
 Update: For some reason, this option only works if you select the top left corner first and then drag to bottom right.
 
 ##"Highlight region for area count? (n)" 
-If you want to have motion detection across the entire frame, but count the number of times an object is inside a certain portion of the frame. Default is 'n'o. If set to yes, only frames in that area will be output, along with a new counter 'area counter.csv' that gives the time stamp and the x,y coordinates.  
+If you want to have motion detection across the entire frame, but count the number of times an object is inside a certain portion of the frame. Default is 'n'o. If set to yes, only frames in that area will be output, along with a new counter 'area counter.csv' that gives the time stamp and the x,y coordinates. 
+
+### Output images as 'frames', 'video' or 'both' ('frames') 
+If both, At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS). I'm still testing 'video' only, to delete the frames, let me know if there are issues with codecs and playing in other media players. The frames still need to be written to file. Please note that choosing video or both will add a bit of time as video is encoded. 
+
+ 
 
 ##Don't see a feature? Request it for version 2.0
 

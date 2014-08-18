@@ -52,7 +52,7 @@ This takes advantage of the fact that the vast majority of events occur in runs,
 ###"Subregion of interest to 'include' or 'exclude'? ('include')
 Videos often have a single object that moves consistently throughout the stream. For example, underwater cameras often attract fish by using caged bait, which slowly drifts up and down. These known sources of motion can be excluded by setting a region to ignore. Simply use the **Subsect the image by selecting a region of interest? ('y'es or 'n'o)** feature, and then specify 'exclude'. The first window of the video will pop up, and the user can draw using **right click** a rectangle around the area to ignore. After drawing the rectangle, hit ESC to exit the screen. The resulting first frame, with the excluded area indicated with a white box, will flash briefly. Don't worry, the output image will still have the whole frame, but any movement inside the excluded area will be ignored!
 
-*Update: For some reason, this option only works if you select the top left corner first and then drag to bottom right.*
+*Update: This option only works if you select the top left corner first and then drag to bottom right.*
 
 ##"Highlight region for area count? (n)" 
 If you want to have motion detection across the entire frame, but count the number of times an object is inside a certain portion of the frame. Default is 'n'o. If set to yes, only frames in that area will be output, along with a new counter 'area counter.csv' that gives the time stamp and the x,y coordinates. 

@@ -1,4 +1,13 @@
+Hi all,
+
+I've received a number of emails from MotionMeerkat users, here i can help people work through some common errors.
+
+*Please*, make sure you have the latest version installed. I am updating all the time, and continue to make changes and tweak defaults. 
+
+
 # Common Errors
+
+
 * The most common error is that the file path does not exist. 
 
 Depending on your exact operating system setup, you may need to change \ to / slashes. Try this first!

@@ -15,8 +15,9 @@ Depending on your exact operating system setup, you may need to change \ to / sl
 
 * For videos that have been altered or compressed, you may get alot of red text with errors like:
 
-decode_slice_header error and missing reference picture. *This is a side error and does not effect motion detection.*
-or [h264 @ 035366e0] no frame!
+decode_slice_header error and missing reference picture or [h264 @ 035366e0] no frame!
+ *This is a side error and does not effect motion detection.*
+
 
 * Access is denied
 

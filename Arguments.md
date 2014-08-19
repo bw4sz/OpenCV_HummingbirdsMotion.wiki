@@ -1,4 +1,5 @@
-Here are the current arguments for MotionMeerkat 1.5. Arguments are broken into two sections. Additional options are shown is using selects 'y'. Defaults are in parenthesis, and are selected by hitting enter.
+##Arguments
+Here are the current arguments for MotionMeerkat Version 1.5. Arguments are broken into two sections. Additional options are shown is using selects 'y'. Defaults are in parenthesis, and are selected by hitting enter.
 
 ### 'batch' run or single 'file' (file)
   * If you have a directory of videos, type 'batch', if you are running one video, type 'file'

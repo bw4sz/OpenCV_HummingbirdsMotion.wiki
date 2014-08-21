@@ -58,6 +58,8 @@ Videos often have a single object that moves consistently throughout the stream.
 ##"Highlight region for area count? (n)" 
 If you want to have motion detection across the entire frame, but count the number of times an object is inside a certain portion of the frame. Default is 'n'o. If set to yes, only frames in that area will be output, along with a new counter 'area counter.csv' that gives the time stamp and the x,y coordinates. 
 
+If you select this option, a small teal box will appear around your desired area anytime the object is within that area. Please let me know if you find this box helpful/annoying, it was suggested by a user. 
+
 ### Output images as 'frames', 'video' or 'both' ('frames') 
 If both, At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS). I'm still testing 'video' only, to delete the frames, let me know if there are issues with codecs and playing in other media players. The frames still need to be written to file. Please note that choosing video or both will add a bit of time as video is encoded. 
 

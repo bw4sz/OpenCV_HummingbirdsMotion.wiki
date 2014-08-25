@@ -13,16 +13,16 @@ motion_dev.exe --inDEST "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/test
 
 In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv and the output directory of jpegs should go to C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/. Everything else was held at the default. 
 
-Please note that none of the --arguments are on seperate lines, its just an effect of the text editor.
+Please note that none of the --arguments are on separate lines, its just an effect of the text editor.
 
+Arguments do not need to be in quotes. To specify frames you need to do,
+
+makeVID=frames ***not*** makeVID='frames' 
 **True/False Arguments**
 Instead of using the 'n'o or 'y'es syntax, please use the direct flags, so to set plotwatcher=True just set the flag --plotwatcher
 i.e motion_dev.exe --plotwatcher is all defaults but plotwatcher set to true!
 
-
-***Please note that file paths for both input and output need to be in quotes*** so that the drive (eg. C:\) is not parsed!
-
-The parse_args() method allows long options to be abbreviated to a prefix, if the abbreviation is unambiguous (the prefix matches a unique option), such that threshT can be called --t and inDEST --i, but adapt cannot be --a because there is also accAVG that begins with the letter a. The parse will flag ambigious usage.
+The parse_args() method allows long options to be abbreviated to a prefix, if the abbreviation is unambiguous (the prefix matches a unique option), such that threshT can be called --t and inDEST --i, but adapt cannot be --a because there is also accAVG that begins with the letter a. The parse will flag ambiguous usage.
 
 ##Available arguments
 *All of the arguments on the in text prompt, 

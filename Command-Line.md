@@ -11,12 +11,9 @@ You have two simple options to get this working.
 
 `motion_dev.exe --inDEST "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv"" --fileD "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/"`
 
-In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv and the output directory of jpegs should go to C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/. Everything else was held at the default. 
+In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv and the output directory of jpegs should go to C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/. Everything else was held at the default. Please note that none of the --arguments are on separate lines, its just an effect of the text editor.
 
 ### Tips
-
-
-* Please note that none of the --arguments are on separate lines, its just an effect of the text editor.
 
 * Arguments do not need to be in quotes. To specify frames you need to do: makeVID=frames ***not*** makeVID='frames' 
 

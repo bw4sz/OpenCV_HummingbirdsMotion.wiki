@@ -9,9 +9,12 @@ You have two simple options to get this working.
 1. Add the path of MotionMeerkat to your [Windows Path](http://www.computerhope.com/issues/ch000549.htm)
 2. cd into the directory holding MotionMeerkat and directly call the exe (motion_dev.exe) as such:
 
-motion_dev.exe --inDEST "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv"" --fileD "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/"
+`motion_dev.exe --inDEST "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv"" --fileD "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/"`
 
 In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv and the output directory of jpegs should go to C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/. Everything else was held at the default. 
+
+### Tips
+
 
 * Please note that none of the --arguments are on separate lines, its just an effect of the text editor.
 

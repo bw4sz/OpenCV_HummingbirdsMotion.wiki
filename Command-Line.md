@@ -15,13 +15,9 @@ In this example, i have supplied two arguments, inDest and file D (see below). I
 
 * Please note that none of the --arguments are on separate lines, its just an effect of the text editor.
 
-* Arguments do not need to be in quotes. To specify frames you need to do,
+* Arguments do not need to be in quotes. To specify frames you need to do: makeVID=frames ***not*** makeVID='frames' 
 
-* makeVID=frames ***not*** makeVID='frames' 
-
-* **True/False Arguments**
-* Instead of using the 'n'o or 'y'es syntax, please use the direct flags, so to set plotwatcher=True just set the flag --plotwatcher
-* i.e motion_dev.exe --plotwatcher is all defaults but plotwatcher set to true!
+* **True/False Arguments**: Instead of using the 'n'o or 'y'es syntax, please use the direct flags, so to set plotwatcher=True just set the flag --plotwatcher i.e motion_dev.exe --plotwatcher is all defaults but plotwatcher set to true!
 
 * The parse_args() method allows long options to be abbreviated to a prefix, if the abbreviation is unambiguous (the prefix matches a unique option), such that threshT can be called --t and inDEST --i, but adapt cannot be --a because there is also accAVG that begins with the letter a. The parse will flag ambiguous usage.
 

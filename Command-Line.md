@@ -15,7 +15,7 @@ In this example, i have supplied two arguments, inDest and file D (see below). I
 
 ### Tips
 
-* Arguments do not need to be in quotes. To specify frames you need to do: makeVID=frames ***not*** makeVID='frames' 
+* Besides the file paths, Arguments do not need to be in quotes. To specify frames you need to do: makeVID=frames ***not*** makeVID='frames' 
 
 * **True/False Arguments**: Instead of using the 'n'o or 'y'es syntax, please use the direct flags, so to set plotwatcher=True just set the flag --plotwatcher i.e motion_dev.exe --plotwatcher is all defaults but plotwatcher set to true!
 

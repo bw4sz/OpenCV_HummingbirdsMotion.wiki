@@ -8,8 +8,12 @@ Here are the current arguments for MotionMeerkat Version 1.5. Arguments are brok
   * If you are running a single file, enter the full path to the video. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
 C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
 
+Please put the file name in quotes!
+
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/
+
+Please put the file name in quotes!
 
 ### Accumulated averaging sensitivity (0.35):
 The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).

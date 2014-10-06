@@ -34,11 +34,12 @@ The motion detection approach compares each frame to a background image to deter
 
 * **if user selects MOG**
 
-### History of Frames for Gaussian (500)
+* ### History of Frames for Gaussian (500)
 The length of history for the updating of background. Higher values incorporate more information and update slower.
 
-### Variance in MOG to select background? (16)
+* ### Variance in MOG to select background? (16)
 How different does the current value need to be than the background distributions to be considered foreground? The default value is 16, higher values make the detector less sensitive to movement. 
+
 If adapt is y:
 
 ### Adapt the motion sensitivity based on hitrate (n): 

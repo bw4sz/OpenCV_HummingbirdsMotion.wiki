@@ -32,7 +32,7 @@ The motion detection approach compares each frame to a background image to deter
 
 . If the user’s goal is to find motion events, the adaptive accAvg with a high threshold will efficiency find the images with the greatest movement within the video. If the user’s goal is to find the series of images to describe the movement of an organism, the mixture of gaussian approach provides a smoother capture of animal movement. 
 
-* **if user selects MOG**
+ **if user selects MOG**
 
 * ### History of Frames for Gaussian (500)
 The length of history for the updating of background. Higher values incorporate more information and update slower.

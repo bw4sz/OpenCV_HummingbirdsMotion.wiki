@@ -65,3 +65,10 @@ In this example, i have supplied two arguments, inDest and file D (see below). I
 *   -- set_areacounter: "Highlight region for area count? (False)" 
 
 *   --makeVID: Designate output format: 'video', 'frames', 'both'
+
+*  -- submethod: Detector accumulated averaging 'Acc' or mixture of Gaussian 'MOG' (Acc)
+
+* -- moghistory: Length of history for MOG background detector (1000)
+
+* --mogvariance: "Variance in MOG to select background" (16)                              
+

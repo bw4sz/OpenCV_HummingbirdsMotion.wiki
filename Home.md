@@ -26,7 +26,7 @@ https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
 ### How should I cite MotionMeerkat?
 
-MotionMeerkat is currently in review at Methods in Ecology and Evolution. Please contact the author for update. 
+MotionMeerkat: Integrating motion video detection and ecological monitoring. Methods in Ecology and Evolution. Weinstein. B. Accepted: 11/20/2014
 
 ### Where can I get a test video?
 All installation of MotionMeerkat come with a very short test video, and be found: 

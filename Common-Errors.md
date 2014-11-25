@@ -7,6 +7,13 @@ I've received a number of emails from MotionMeerkat users, here i can help peopl
 
 # Common Errors
 
+Open CL error:
+
+Version 1.5.1: Released 9/5/2014: MotionMeerkat was ported to the new OpenCV3 library. Two known warnings including: "Failure to include opencl runtime" are known, but performance does not appear effected. 
+
+This seems to only effect older laptops. Please let me know otherwise!
+
+If you are running on an older machine, there are two options. Use the pre Opencv3 version of MotionMeerkat here, move to a desktop computer, or wait for the soon to be released hosted web service through Iplant. This last option is currently in development, email me if you are interested and should be ready soon. 
 
 * The most common error is that the file path does not exist. 
 

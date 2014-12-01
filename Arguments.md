@@ -13,10 +13,7 @@ Please put the file name in quotes!
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/
 
-**Please put the file name in quotes!**
-
-### Accumulated averaging sensitivity (0.35):
-The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
+**If you are having trouble, try putting the file name in quotes!** It seems to be system specific.
 
 ### Threshold (30)
 This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds, and faster (terrestrial) objects tend to be higher (100). It also depends on the complexity of the background. 
@@ -31,6 +28,10 @@ The smallest size of the contour box to be considered. Expressed in percentage o
 The motion detection approach compares each frame to a background image to determine if there are new objects. Users can select between two background methods, “Accumulated averaging” and “Mixture of Gaussian”. The mixture of gaussian approach is common in the computer vision literature (reviewed in (Bouwmans et al. 2013)), and the algorithm used for MotionMeerkat selects an optimized number of distributions for each pixel (Zivkovic & van der Heijden 2006).  For every pixel in a new frame, the current values are compared to a distribution of previous pixel values at that location in previous frames. If the current value is outside a specified variance of the background distributions, it is classified as foreground. The background distributions are updated over time to account for changes in illumination and camera shake. The user specifies the variance tolerance for rejecting background distributions and the length of history for the updating of background. 
 
 . If the user’s goal is to find motion events, the adaptive accAvg with a high threshold will efficiency find the images with the greatest movement within the video. If the user’s goal is to find the series of images to describe the movement of an organism, the mixture of gaussian approach provides a smoother capture of animal movement. 
+
+** if user selects ACC**
+### Accumulated averaging sensitivity (0.35):
+The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
 
  **if user selects MOG**
 

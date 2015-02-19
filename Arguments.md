@@ -1,5 +1,5 @@
 ##Arguments
-Here are the current arguments for MotionMeerkat Version 1.5. Arguments are broken into two sections. Additional options are shown is using selects 'y'. Defaults are in parenthesis, and are selected by hitting enter.
+Additional options are shown is using selects 'y'. Defaults are in parenthesis, and are selected by hitting enter.
 
 ### 'batch' run or single 'file' (file)
   * If you have a directory of videos, type batch, if you are running one video, type file.
@@ -18,7 +18,7 @@ C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
 ### Threshold (30)
 This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds, and faster (terrestrial) objects tend to be higher (100). It also depends on the complexity of the background. 
 
-### Minimum motion contour size (0.15)
+### Minimum motion contour size (0.2)
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1% of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter.
 
 **Advanced Options**
@@ -28,6 +28,8 @@ The smallest size of the contour box to be considered. Expressed in percentage o
 The motion detection approach compares each frame to a background image to determine if there are new objects. Users can select between two background methods, “Accumulated averaging” and “Mixture of Gaussian”. The mixture of gaussian approach is common in the computer vision literature (reviewed in (Bouwmans et al. 2013)), and the algorithm used for MotionMeerkat selects an optimized number of distributions for each pixel (Zivkovic & van der Heijden 2006).  For every pixel in a new frame, the current values are compared to a distribution of previous pixel values at that location in previous frames. If the current value is outside a specified variance of the background distributions, it is classified as foreground. The background distributions are updated over time to account for changes in illumination and camera shake. The user specifies the variance tolerance for rejecting background distributions and the length of history for the updating of background. 
 
 . If the user’s goal is to find motion events, the adaptive accAvg with a high threshold will efficiency find the images with the greatest movement within the video. If the user’s goal is to find the series of images to describe the movement of an organism, the mixture of gaussian approach provides a smoother capture of animal movement. 
+
+**If the scene is highly variables then mixture of gaussian will work best. It adapts much better than Accumulated Averaging.** I've left Accumulated averaging as the default, but its really a toss up depending on your video. Definitely try both.
 
 ** if user selects ACC**
 ### Accumulated averaging sensitivity (0.35):

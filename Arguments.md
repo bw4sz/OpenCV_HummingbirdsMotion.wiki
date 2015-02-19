@@ -8,7 +8,7 @@ Here are the current arguments for MotionMeerkat Version 1.5. Arguments are brok
   * If you are running a single file, enter the full path to the video. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
 C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
 
-Please put the file name in quotes!
+**Depending on your system you may need to be the file name in quotes" Most times you shouldn't use quotes, but if you have any special characters.** If you are getting file path does not exist, check this first.
 
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/

@@ -11,8 +11,8 @@ You can adjust the minimum size parameter. Try both the ACC and MOG subtraction 
 ##Interpreting the parameter log
 *Here is an example of run that didn't go so well, we missed most of the desired movement*
 
-Run type: file
-Input file path: C:/Users/Ben/Desktop/Control.avi
+    Run type: file
+    Input file path: C:/Users/Ben/Desktop/Control.avi
 Output dir: C:\MotionMeerkat
 Adapt accAvg? False
 Threshold 20.0
@@ -22,17 +22,15 @@ Scan frames: 0
 Set ROI: exclude
 Area counter?: False
 Output type?: frames
-
 Total run time (min): 0.38 
  Average frames per second: 12.48 
- 
  Thank you for using MotionMeerkat! 
 Candidate motion events: 1 
  Frames skipped due to AccAvg: 0 
  **Frames skipped due to Threshold: 246 **
  Frames skipped due to minSIZE: 36 
- Total frames in files: 283 
- Hitrate: 0.35 % 
-Exiting
+   Total frames in files: 283 
+   Hitrate: 0.35 % 
+   Exiting
 
 I've bolded the most important output, 246 frames were skipped due to threshold. Its a good guess that the threshold is too high.

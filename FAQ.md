@@ -1,0 +1,6 @@
+Here i'll copy correspondence by email that i have with users to help share problems and solutions. Names have been replaced.
+
+>The videos I want to use it on is to detect any fish in the open water column (see clip "Control"). I'm expecting >there to be very few fish which is why it would be extremely advantageous to use your software to save me days of >watching the footage. As you can see there are particles of detritus that are present in the water column. I was >wondering if you could suggest the best settings to use to pick up animal movement (see clip "mussel" for an >example of the fish that may be present) but to ignore these particles?
+
+Hi User, 
+You can adjust the minimum size parameter. Try both the ACC and MOG subtraction methods in advanced options. The more critical problem is that your camera isn't very well secured, so its bouncing up and down. It will take a bit of playing around to get your best settings because of this. Start with these small clips - maybe start  near accAvg=0.2 minsize = 0.3, threshold = 20, but pay attention to the parameter output log it will tell you 'why' each frame was skipped. 

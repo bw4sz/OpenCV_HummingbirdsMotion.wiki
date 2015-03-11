@@ -1,3 +1,8 @@
+# When in doubt, redownload first!
+
+MotionMeerkat is an evolving tool and i'm fielding and fixing bug reports all the time.
+If you having an error, **please report it**. Click on issues and leave me a note, let me know what parameter settings we used and what the error report is. Thanks!
+
 Hi all,
 
 I've received a number of emails from MotionMeerkat users, here i can help people work through some common errors.

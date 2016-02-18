@@ -13,12 +13,10 @@ C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/
 
-**If you are having trouble, try putting the file name in quotes!** It seems to be system specific.
-
 ### Threshold (30)
 This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds, and faster (terrestrial) objects tend to be higher (100). It also depends on the complexity of the background. 
 
-### Minimum motion contour size (0.2)
+### Minimum motion contour size (0.3)
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1% of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter.
 
 **Advanced Options**

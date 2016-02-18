@@ -36,4 +36,4 @@ A much larger test video (2.4 GB) is available [here](https://www.dropbox.com/s/
 
 Both of these videos come from a plotwatcher time lapse camera and should be set to 'y' (yes) in that option. 
 
-To review output frames, i highly suggest the free download, (fastpictureviewer)[http://www.fastpictureviewer.com/].
+To review output frames, i highly suggest the free download, [fastpictureviewer](http://www.fastpictureviewer.com/).

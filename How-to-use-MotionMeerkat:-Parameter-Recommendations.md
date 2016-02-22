@@ -6,6 +6,7 @@
 * Are those boxes far too small, such that they may capture wind? Raise the minimum size contour.  
 * Is too much background motion being captured, like distant objects? Raise the accumulated averaging (accAvg parameter) or MOG learning rate.
 * Are slow moving objects being captured? Raise the threshold parameter.
+* Download [Fastpictureviewer](http://www.fastpictureviewer.com/) (free). Its a great program that helps you review frames at speed. I can review about 300 frames (the output of 12 hours of hummingbird observation) in about 8 minutes. 
 
 ## Do you have very long videos?
 

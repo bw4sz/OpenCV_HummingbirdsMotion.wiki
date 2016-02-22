@@ -1,6 +1,6 @@
 # Welcome to MotionMeerkat!
 
-![](https://raw.githubusercontent.com/bw4sz/OpenCV_HummingbirdsMotion/master/Bisque_Dev/public/little_thumbnail.bmp)
+![](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/blob/master/thumbnail.ico)
 
 ### What is MotionMeerkat?
 

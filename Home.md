@@ -25,8 +25,7 @@ The program is not a miracle. If you cannot see your organism in the image, it w
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/6
 
 ### How should I cite MotionMeerkat?
-
-Weinstein, B. G. (2014), MotionMeerkat: integrating motion video detection and ecological monitoring. Methods in Ecology and Evolution. doi: 10.1111/2041-210X.12320
+Weinstein, B. G. (2015), MotionMeerkat: integrating motion video detection and ecological monitoring. Methods in Ecology and Evolution, 6: 357–362. doi: 10.1111/2041-210X.12320
 
 ### Where can I get a test video?
 All installation of MotionMeerkat come with a very short test video, and be found: 

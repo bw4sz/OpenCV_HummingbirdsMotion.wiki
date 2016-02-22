@@ -39,7 +39,7 @@
 
 * -- set_areacounter: "Highlight region for area count? (False)" 
 
-* --makeVID: Designate output format: 'video', 'frames', 'both'
+* --makeVID: Designate output format: 'video', 'frames', 'both', 'none'
 
 * --submethod: Detector accumulated averaging 'Acc' or mixture of Gaussian 'MOG' (Acc)
 

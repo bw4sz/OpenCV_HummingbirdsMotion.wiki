@@ -30,6 +30,7 @@ If you have time lapse video, stick with acc averaging, or MOG with very fast up
 For higher frame rates, MOG will be smoother, faster, and more consistent.
 
 ** if user selects ACC**
+
 ### Accumulated averaging sensitivity (0.35):
 The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
 
@@ -44,7 +45,7 @@ In place of changing the length of history, the learning rate controls the speed
 * ### Variance in MOG to select background? (16)
 How different does the current value need to be than the background distributions to be considered foreground? The default value is 16, higher values make the detector less sensitive to movement. 
 
-If adapt is y:
+**If user selects adapt Acc**
 
 ### Adapt the motion sensitivity based on hitrate (n): 
 This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
@@ -52,7 +53,7 @@ This is a 'y'es or 'n'o question asking whether you want to provide a expected h
 * ### Expected percentage of frames with motion (decimal 0.01): 
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
 
-###Subsect the image by selecting a region of interest? (n) 
+### Subsect the image by selecting a region of interest? (n) 
 If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.
  
 ###"Subregion of interest to 'include' or 'exclude'? ('include')

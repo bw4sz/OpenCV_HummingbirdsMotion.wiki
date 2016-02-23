@@ -61,10 +61,11 @@ You have two simple options to get this working.
 
 `main.exe --inDEST C:/Users/Ben/Desktop/test.avi --fileD C:/MotionMeerkat`
 
-In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Ben and the output directory of jpegs should go to C:/MotionMeerkat. Everything else was held at the default.
+In this example, i have supplied two arguments, the path to the file and the path to where output should be placed (see above). I have specified the values for each of those arguments. Everything else was held at the default.
+
 ### Tips
 
-* Besides the file paths, Arguments do not need to be in quotes. To specify frames you need to do: makeVID=frames ***not*** makeVID='frames' 
+* Arguments do not need to be in quotes. To specify frames you need to do: makeVID=frames ***not*** makeVID='frames' 
 
 * **True/False Arguments**: Instead of using the 'n'o or 'y'es syntax, please use the direct flags, so to set plotwatcher=True just set the flag --plotwatcher i.e main.exe --plotwatcher is all defaults but plotwatcher set to true!
 

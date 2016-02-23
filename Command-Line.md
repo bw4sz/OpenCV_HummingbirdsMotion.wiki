@@ -1,5 +1,6 @@
 ##Available arguments
-*All of the arguments on the in text prompt, 
+
+Please note that to allow piping, the diagnostic plots will be saved, but not shown, when running from command line. The output plot will flash briefly as a side effect.  
 
 ###Optional Arguments and Default (given in parenthesis)
 

@@ -18,11 +18,11 @@ Please note that to allow piping, the diagnostic plots will be saved, but not sh
 
 * -- accAvg (0.35): Fixed background averaging rate
 
-* -- frameHIT (0.01): expected percentage of motion frames
+* -- frameHIT (0.02): expected percentage of motion frames
 
 * -- threshT (30): Threshold of movement
 
-* -- minSIZE (0.15): Minimum size of contour
+* -- minSIZE (0.3): Minimum size of contour
 
 * -- burnin (0): Delay time
 
@@ -44,10 +44,13 @@ Please note that to allow piping, the diagnostic plots will be saved, but not sh
 
 * --submethod: Detector accumulated averaging 'Acc' or mixture of Gaussian 'MOG' (Acc)
 
-* -- moglearning: Learning rate of the MOG detector (0.1)
+* -- moglearning: Learning rate of the MOG detector (0.15)
 
-* -- mogvariance: "Variance in MOG to select background" (16)                              
+* -- mogvariance: Variance in MOG to select background" (16)                              
 
+* -- windy: "Correct for wind be limiting the number of consecutive frames"
+
+* --windy_min No more than 90% of frames can be returned in x number of minutes
 ## MotionMeerkat can be run in the cmd line
 
 You can make a .bat script that shows how MotionMeerkat can be utilized in a pipeline or direct command line experience. For comfortable command line users, this will greatly reduce the amount of typing needed. I use python and call my arguments from there. [Here is an example file] https://github.com/bw4sz/OpenCV_HummingbirdsMotion/blob/master/MotionMeerkat/testing.py).

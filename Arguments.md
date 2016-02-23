@@ -2,7 +2,7 @@
 
 Defaults are in parenthesis, and are selected by hitting enter.
 
-### 'batch' run or single 'file' (file)
+### Batch run or single file? (file)
   * If you have a directory of videos, type batch, if you are running one video, type file.
 
 ### Enter video input
@@ -20,7 +20,7 @@ This threshold parameter provides a filter to remove small movements. It ranges 
 ### Minimum motion contour size (0.3)
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1 % of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter, increase slowly.
 
-## Advanced Options**
+## Advanced Options
 
 ### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (ACC)
 

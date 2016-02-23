@@ -49,7 +49,7 @@ If adapt is y:
 ### Adapt the motion sensitivity based on hitrate (n): 
 This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
 
-* ###"Expected percentage of frames with motion (decimal 0.01): 
+* ### Expected percentage of frames with motion (decimal 0.01): 
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
 
 ###Subsect the image by selecting a region of interest? (n) 

@@ -22,10 +22,9 @@ The smallest size of the contour box to be considered. Expressed in percentage o
 
 ## Advanced Options
 
-### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (ACC)
+### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (MOG)
 
-If you have time lapse video, stick with acc averaging, or MOG with very fast update rates (less than 200). 
-[See here](http://docs.opencv.org/trunk/db/d5c/tutorial_py_bg_subtraction.html#gsc.tab=0)
+If you have really choppy time lapse video, stick with acc averaging, but future dev will be based on MOG and its superior accuracy.[See here](http://docs.opencv.org/trunk/db/d5c/tutorial_py_bg_subtraction.html#gsc.tab=0)
 
 For higher frame rates, MOG will be smoother, faster, and more consistent.
 

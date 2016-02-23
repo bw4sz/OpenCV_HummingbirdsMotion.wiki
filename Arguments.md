@@ -48,7 +48,7 @@ This the ratio of frames expected to have motion events for adaptive averaging. 
 * ### History of Frames for Gaussian (500) *Deprecated*
 The length of history for the updating of background. Higher values incorporate more information and update slower.
 
-* ### MOG Learning Rate (0.1)
+* ### MOG Learning Rate (0.15)
 In place of changing the length of history, the learning rate controls the speed at which the background updates. Ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.4, unless that is alot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
 
 * ### Variance in MOG to select background? (16)

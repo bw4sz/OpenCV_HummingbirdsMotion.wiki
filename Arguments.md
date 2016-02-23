@@ -29,7 +29,7 @@ If you have time lapse video, stick with acc averaging, or MOG with very fast up
 
 For higher frame rates, MOG will be smoother, faster, and more consistent.
 
-** If user selects ACC**
+**If user selects ACC**
 ***
 
 * ### Accumulated averaging sensitivity (0.35):
@@ -40,9 +40,10 @@ This is a 'y'es or 'n'o question asking whether you want to provide a expected h
 
 * ### Expected percentage of frames with motion (decimal 0.01): 
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
+
 ***
 
-If user selects MOG
+**If user selects MOG**
 ***
 
 * ### History of Frames for Gaussian (500) *Deprecated*

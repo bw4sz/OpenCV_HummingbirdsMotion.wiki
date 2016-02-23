@@ -59,7 +59,7 @@ You have two simple options to get this working.
 
 2. cd into the directory holding MotionMeerkat and directly call the exe (main.exe) as such:
 
-`main.exe --inDEST "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv"" --fileD "C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/"`
+`main.exe --inDEST C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv --fileD C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/`
 
 In this example, i have supplied two arguments, inDest and file D (see below). I have specified the values for each of those arguments. In input location of the test file is C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/PlotwatcherTest.tlv and the output directory of jpegs should go to C:/Users/Jorge/Documents/OpenCV_HummingbirdsMotion/testing/. Everything else was held at the default. Please note that none of the --arguments are on separate lines, its just an effect of the text editor.
 

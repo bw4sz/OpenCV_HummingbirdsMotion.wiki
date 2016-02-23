@@ -1,7 +1,7 @@
 #Getting Started
 
-* Start by making a subclip of your desired target [using VLC](http://www.cnet.com/how-to/how-to-create-video-clips-in-vlc/)
-* Start conservative with the defaults. Most people complain they are returning too many images at first. This is by design, you want to tighten the settings once you know everything works
+* Start by making a subclip of your desired target [using VLC](http://www.cnet.com/how-to/how-to-create-video-clips-in-vlc/). **Make your subclip representative of the entire video**. The MOG background detector learns from the first few frames (~60). If your object of interest exists in the first frame, this will cause very poor performance. Optimal subclips are 2 or 3 minutes, with your object of interest in one period. 
+* Start conservative with the defaults. Most people complain they are returning too many images at first. This is by design, you want to tighten the settings once you know everything works.
 * Start with draw_boxes on, this will allow you to see what is triggering movement. Look at the output frames, the red boxes are bounding box of the movement pixels. 
 * Are those boxes far too small, such that they may capture wind? Raise the minimum size contour.  
 * Is too much background motion being captured, like distant objects? Raise the accumulated averaging (accAvg parameter) or MOG learning rate.

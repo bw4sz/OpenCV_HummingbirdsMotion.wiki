@@ -20,7 +20,7 @@ This threshold parameter provides a filter to remove small movements. It ranges 
 ### Minimum motion contour size (0.3)
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1 % of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter, increase slowly.
 
-**Advanced Options**
+## Advanced Options**
 
 ### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (ACC)
 
@@ -78,7 +78,7 @@ This is an important consideration for any video. While we all love glossy video
 
 This takes advantage of the fact that the vast majority of events occur in runs, where there will be many no motion frames, and suddenly motion frames all together. Of course, any events within the skip frames will be missed entirely. For example, if you had a frame rate of 30 frames per second, and you were skipping every 2 frames, any motion event that occurred at less than a 1/15 of a second would be missed (though i'd venture this is very few recognizable events). The user should be aware that this setting interacts with the other motion filters. By making the video more choppy (reducing the frame rate), the same events have MORE motion per frame. Therefore there will be on average more motion in the video. Consequently as you increase the number of frames skipped, one should (gently) increase the accAvg and/or the threshold for movement. The minSIZE should be much less effected.  
 
-##"Highlight region for area count? (n)" 
+### Highlight region for area count? (n)
 If you want to have motion detection across the entire frame, but count the number of times an object is inside a certain portion of the frame. Default is 'n'o. If set to yes, only frames in that area will be output, along with a new counter 'area counter.csv' that gives the time stamp and the x,y coordinates. 
 
 If you select this option, a small teal box will appear around your desired area anytime the object is within that area. Please let me know if you find this box helpful/annoying, it was suggested by a user. 

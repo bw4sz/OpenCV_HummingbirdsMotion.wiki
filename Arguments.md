@@ -40,10 +40,10 @@ This is a 'y'es or 'n'o question asking whether you want to provide a expected h
 
 * ### Expected percentage of frames with motion (decimal 0.01): 
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
+***
 
-
-** If user selects MOG **
-**
+If user selects MOG
+***
 
 * ### History of Frames for Gaussian (500) *Deprecated*
 The length of history for the updating of background. Higher values incorporate more information and update slower.
@@ -53,6 +53,7 @@ In place of changing the length of history, the learning rate controls the speed
 
 * ### Variance in MOG to select background? (16)
 How different does the current value need to be than the background distributions to be considered foreground? The default value is 16, higher values make the detector less sensitive to movement. 
+***
 
 ### Subsect the image by selecting a region of interest? (n) 
 If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.

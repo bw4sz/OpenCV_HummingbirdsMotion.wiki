@@ -1,5 +1,6 @@
 ##Arguments
-Additional options are shown is using selects 'y'. Defaults are in parenthesis, and are selected by hitting enter.
+
+Defaults are in parenthesis, and are selected by hitting enter.
 
 ### 'batch' run or single 'file' (file)
   * If you have a directory of videos, type batch, if you are running one video, type file.
@@ -37,7 +38,7 @@ The accAvg parameter controls the background image (see paper). This background 
 * ### History of Frames for Gaussian (500) *Deprecated*
 The length of history for the updating of background. Higher values incorporate more information and update slower.
 
-* ### MOG Learning Rate (0.1) *Deprecated*
+* ### MOG Learning Rate (0.1)
 In place of changing the length of history, the learning rate controls the speed at which the background updates. Ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.4, unless that is alot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
 
 * ### Variance in MOG to select background? (16)
@@ -61,6 +62,9 @@ Videos often have a single object that moves consistently throughout the stream.
 
 ###Burn In (0)
 A delay in starting the motion detection. Often useful to ignore camera setup or deployment. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
+
+### Draw red boxes to highlight motion? (n)
+This is useful for debugging. The motion objects will be drawn with a red bounding box. 
 
 ### Set frame rate in frames per second? (n)
 The majority of cameras have encoded frame rates that are read directly by MotionMeerkat. However, i find that many users compress,alter, or otherwise save their video files in such a way that it breaks the metadata. To ensure best performance, please include the frame_rate of the camera setting. If 'n' MotionMeerkat will attempt to read metadata. 

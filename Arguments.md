@@ -54,6 +54,7 @@ In place of changing the length of history, the learning rate controls the speed
 
 * ### Variance in MOG to select background? (16)
 How different does the current value need to be than the background distributions to be considered foreground? The default value is 16, higher values make the detector less sensitive to movement. 
+
 ***
 
 ### Subsect the image by selecting a region of interest? (n) 

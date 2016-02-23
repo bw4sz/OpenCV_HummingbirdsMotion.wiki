@@ -2,7 +2,7 @@
 
 Defaults are in parenthesis, and are selected by hitting enter.
 
-### Batch run or single file? (file)
+### Batch' run, single video 'file' or folder of ordered 'pictures'? (file)
   * If you have a directory of videos, type batch, if you are running one video, type file.
 
 ### Enter video input

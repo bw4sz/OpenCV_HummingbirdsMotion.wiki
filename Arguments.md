@@ -6,10 +6,9 @@ Defaults are in parenthesis, and are selected by hitting enter.
   * If you have a directory of videos, type batch, if you are running one video, type file.
 
 ### Enter video input
-  * If you are running a single file, enter the full path to the video. For example, every installation of MotionMeerkat comes with a sample test file; likely located here: 
-C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv
+  * If you are running a single file, enter the full path to the video. For example, every installation of MotionMeerkat comes with a sample test file, hit enter when prompted and it will go to default (likely located here: C:/Program Files (x86)/MotionMeerkat/data/PlotwatcherTest.tlv)
 
-Depending on your system you may need to be the file name in quotes due to the x86 space" Most times you shouldn't use quotes, but if you have any special characters, such as spaces, you may need to try this option. If you are getting file path does not exist, check this first. In general please do not use quotes for any arguments.
+If you are getting file path does not exist, check this special characters. File names with spaces, underscores, hyphens and other characters are likely to fail!
 
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/

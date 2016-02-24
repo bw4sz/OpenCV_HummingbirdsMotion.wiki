@@ -56,6 +56,20 @@ How different does the current value need to be than the background distribution
 
 ***
 
+* ### Ignore frames in the first X minutes to allow MOG to smoothly initialize. (0)
+The MOG detector adaptively learns during about the background. In videos with low frame rates, there is relatively little time to learn before movement occurs. This often causes the first minute of frames to be more likely to be returned. This argument ignores these frames. The default waits no seconds before returning frames. 
+
+* ### Cap the number of consecutive frames to reduce wind?
+Set to allow following argument.
+
+* ### Remove single frames without neighbors to reduce wind (n)?
+
+* ### Eliminate frames with no neighbors within X seconds'? (10)
+Eliminate transient motion objects. Post-processing looks at the distance among frames returned and removes frames whose closest neighbors in more than X seconds away. 
+
+* ### If more than 90% of consecutive frames in X minutes are returned, delete frames (3).
+This caps the number of consecutive frames that can be returned. At the end of the run, the program looks at the series of frames and eliminates minutes of returns that have more than 90% of the frames returned to file. This should help reduce wind in egregious scenarios. Use cautiously!
+
 ### Subsect the image by selecting a region of interest? (n) 
 If you want MotionMeerkat to scan just one part of the image, enter 'y', and the first frame will appear. Drag a single rectangle across the desired area and click. Hit esc. The first image will appear in the cropped view. All motion outside the region of interest will be ignored.
  

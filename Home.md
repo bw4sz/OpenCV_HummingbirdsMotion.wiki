@@ -4,11 +4,7 @@
 
 ### What is MotionMeerkat?
 
-MotionMeerkat is an open source tool designed to find candidate motion events inside video streams.It also provides basic semantic information about objects including time stamp and x,y coordinates within the frame.
-
-### Who should use MotionMeerkat?
-
-Anyone! This tool was made for terrestrial and marine ecologists who are sick of reviewing hours of video data.
+MotionMeerkat is an open source tool designed to find candidate motion events inside video streams.It also provides basic semantic information about objects including time stamp and x,y coordinates within the frame. The user then reviews the output frames for organisms of interest. I strongly recommend [free version of fastpictureviewer](http://www.fastpictureviewer.com/) to quickly score frames.
 
 ### Where can I download MotionMeerkat?
 http://benweinstein.weebly.com/motionmeerkat.html

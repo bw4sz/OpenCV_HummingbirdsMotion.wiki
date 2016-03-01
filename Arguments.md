@@ -13,6 +13,16 @@ If you are getting file path does not exist, check this special characters. File
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/
 
+### "'Auto' mode or 'manual'. Auto mode will define settings based on video properties. Manual mode allows greater flexibility. (auto)
+
+***
+If auto mode:
+
+* How much background variation [eg. wind, waves, debris] do you expect in your video?\n0[no movement, eg. underwater] to 5 [extreme movement, eg. windy trees]: (2)
+
+* How quickly does your organism move? 0[slowly, eg. fish] to 5[quickly, eg. flying insects] (2)
+
+
 ### Threshold (30)
 This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds (eg. 10), and faster (terrestrial) objects tend to be higher (eg. 100). It also depends on the complexity of the background. 
 

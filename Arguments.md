@@ -16,24 +16,30 @@ If you are getting file path does not exist, check this special characters. File
 ### "'Auto' mode or 'manual'. Auto mode will define settings based on video properties. Manual mode allows greater flexibility. (auto)
 
 ***
-If auto mode:
+# Auto mode:
 
 * How much background variation [eg. wind, waves, debris] do you expect in your video?\n0[no movement, eg. underwater] to 5 [extreme movement, eg. windy trees]: (2)
 
 * How quickly does your organism move? 0[slowly, eg. fish] to 5[quickly, eg. flying insects] (2)
 
+# Manual Mode
 
-### Threshold (30)
-This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds (eg. 10), and faster (terrestrial) objects tend to be higher (eg. 100). It also depends on the complexity of the background. 
+* ### Sensitivity to background movement, ranging from 0 [very sensitive] to 1.\nRecommended between 0.05 for still videos and 0.2 for windy videos\nAs learning rate increases, fewer frames will be returned (0.15)
+
+In place of changing the length of history, the learning rate controls the speed at which the background updates. Ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.2, unless that is alot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects, and learning too fast, such that little changes become part of the background. For example, if the rate is too high, a twig moving will be caught as it **returns** to its original location. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
+
+### Background threshold.\nMotion objects more similar in color to background (such as night or underwater) need a lower threshold. Increase to reduce wind error. (16)
+How different does the current value need to be than the background distributions to be considered foreground? The default value is 16, higher values make the detector less sensitive to movement. 
 
 ### Minimum motion contour size (0.3)
 The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1 % of the frame. This filter helps removed small pixel movements. It should be increased slowly, see parameter recommendations. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter, increase slowly.
 
 ## Advanced Options
 
-### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (MOG)
+### Adapt the motion sensitivity based on video properties?(y)     
 
-If you have really choppy time lapse video, stick with acc averaging, but future dev will be based on MOG and its superior accuracy.[See here](http://docs.opencv.org/trunk/db/d5c/tutorial_py_bg_subtraction.html#gsc.tab=0)
+### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (MOG)
+If you have really choppy time lapse video, try acc averaging, but all future dev will be based on MOG and its superior accuracy and flexibility.[See here](http://docs.opencv.org/trunk/db/d5c/tutorial_py_bg_subtraction.html#gsc.tab=0)
 
 For higher frame rates, MOG will be smoother, faster, and more consistent.
 
@@ -43,8 +49,8 @@ For higher frame rates, MOG will be smoother, faster, and more consistent.
 * ### Accumulated averaging sensitivity (0.35):
 The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
 
-* ### Adapt the motion sensitivity based on hitrate (n): 
-This is a 'y'es or 'n'o question asking whether you want to provide a expected hitrate. If 'y', MotionMeerkat will ask for the hitrate (below). Every 10min of video, MotionMeerkat will increase the sensitivity if it has less than the anticipated hitrate, and decrease the sensitivity if it has greater than expected hitrate. This is a very useful strategy, and can help set a guideline for the % of frames a user is willing to review. I suggest using this option, and provide a generous over estimate. This will protect in missing events, but also protect against runaway scenes with rapid background movements.
+### Threshold (30)
+This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds (eg. 10), and faster (terrestrial) objects tend to be higher (eg. 100). It also depends on the complexity of the background. 
 
 * ### Expected percentage of frames with motion (decimal 0.01): 
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
@@ -57,11 +63,8 @@ This the ratio of frames expected to have motion events for adaptive averaging. 
 * ### History of Frames for Gaussian (500) *Deprecated*
 The length of history for the updating of background. Higher values incorporate more information and update slower.
 
-* ### MOG Learning Rate (0.15)
-In place of changing the length of history, the learning rate controls the speed at which the background updates. Ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.4, unless that is alot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
 
-* ### Variance in MOG to select background? (16)
-How different does the current value need to be than the background distributions to be considered foreground? The default value is 16, higher values make the detector less sensitive to movement. 
+
 
 ***
 

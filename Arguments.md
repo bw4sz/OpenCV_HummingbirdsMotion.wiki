@@ -11,7 +11,7 @@ If you are getting file path does not exist, check this special characters. File
 ### File Destination Folder (C:/MotionMeerkat)
  * The directory where the candidate motion jpegs are stored. It should be on a writeable directory, i.e in the C: or D: drive. Some users, depending on privacy settings, may experience trouble saving in their "My documents". Default set to C:/MotionMeerkat/
 
-### "'Auto' mode or 'manual'. Auto mode will define settings based on video properties. Manual mode allows greater flexibility. (auto)
+### 'Auto' mode or 'manual'. Auto mode will define settings based on video properties. Manual mode allows greater flexibility. (auto)
 
 ***
 # Auto mode:
@@ -21,7 +21,10 @@ If you are getting file path does not exist, check this special characters. File
 * How quickly does your organism move? 0[slowly, eg. fish] to 5[quickly, eg. flying insects] (2)
 
 * "'Draw' or 'enter' the expected size of your smallest object of interest? (enter)
-If draw, the first image will pop up and the user should drag from top left to bottom right by right clicking and holding. Hit esc when complete. This is the expected size of smallest object in the frame. Objects with area less than this will be ignored. Parameter is adjusted for high frame rate videos.
+If draw, the first image will pop up and the user should drag from top left to bottom right by right clicking and holding. Hit esc when complete. This is the expected size of smallest object in the frame. Objects with area less than this will be ignored. Parameter is adjusted for high frame rate videos. If enter, user will be prompted to enter the expected size in decimals. See 'Minimum motion contour size (0.3)' in manual mode.
+
+* Would you like to set a region of interest to crop based on expected location [ie. flower, nest, bait] (y)
+If y the first image will pop up and the user should drag frmo top left to bottom right of the cropping box by clicking and holding right mouse click. Movements outside this area will be ignored. 
 
 **
 # Manual Mode

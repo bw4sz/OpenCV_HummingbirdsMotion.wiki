@@ -16,10 +16,12 @@ If you are getting file path does not exist, check this special characters. File
 ***
 # Auto mode:
 
-* How much background variation [eg. wind, waves, debris] do you expect in your video?
-0[no movement, eg. underwater] to 5 [extreme movement, eg. windy trees]: (2)
+In auto mode the program picks the parameter values based on your response. For example, if i have a windy video of a flower, and i'm waiting for large butterflies, i know that my target object is fairly large, the background will be quite variable, and my object moves moderately slowly. You can communicate this information to the program by answering the questions below. The user picks from among a range of possibilities. 
 
-* How quickly does your organism move? 0 [slowly, eg. fish] to 5 [quickly, eg. flying insects] (2)
+* How much background variation {eg. wind, waves, debris} do you expect in your video?
+From 0 {no movement, eg. underwater} to 5 {extreme movement, eg. windy trees}: (2)
+
+* How quickly does your organism move? From 0 {slowly, eg. fish} to 5 {quickly, eg. flying insects} (2)
 
 * "'Draw' or 'enter' the expected size of your smallest object of interest? (enter)
 If draw, the first image will pop up and the user should drag from top left to bottom right by right clicking and holding. Hit esc when complete. This is the expected size of smallest object in the frame. Objects with area less than this will be ignored. Parameter is adjusted for high frame rate videos. If enter, user will be prompted to enter the expected size in decimals. See 'Minimum motion contour size (0.3)' in manual mode.

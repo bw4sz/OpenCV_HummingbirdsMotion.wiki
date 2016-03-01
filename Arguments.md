@@ -1,5 +1,3 @@
-##Arguments
-
 Defaults are in parenthesis, and are selected by hitting enter.
 
 ### Batch' run, single video 'file' or folder of ordered 'pictures'? (file)
@@ -22,9 +20,13 @@ If you are getting file path does not exist, check this special characters. File
 
 * How quickly does your organism move? 0[slowly, eg. fish] to 5[quickly, eg. flying insects] (2)
 
+* "'Draw' or 'enter' the expected size of your smallest object of interest? (enter)
+If draw, the first image will pop up and the user should drag from top left to bottom right by right clicking and holding. Hit esc when complete. This is the expected size of smallest object in the frame. Objects with area less than this will be ignored. Parameter is adjusted for high frame rate videos.
+
+**
 # Manual Mode
 
-* ### Sensitivity to background movement, ranging from 0 [very sensitive] to 1.\nRecommended between 0.05 for still videos and 0.2 for windy videos\nAs learning rate increases, fewer frames will be returned (0.15)
+### Sensitivity to background movement, ranging from 0 [very sensitive] to 1.\nRecommended between 0.05 for still videos and 0.2 for windy videos\nAs learning rate increases, fewer frames will be returned (0.15)
 
 In place of changing the length of history, the learning rate controls the speed at which the background updates. Ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.2, unless that is alot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects, and learning too fast, such that little changes become part of the background. For example, if the rate is too high, a twig moving will be caught as it **returns** to its original location. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
 
@@ -37,6 +39,9 @@ The smallest size of the contour box to be considered. Expressed in percentage o
 ## Advanced Options
 
 ### Adapt the motion sensitivity based on video properties?(y)     
+
+* ### Expected percentage of frames with motion (decimal 0.1): 
+This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.1 is 10% of frames. The software will reduce sensitivity if exceeds this level.
 
 ### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (MOG)
 If you have really choppy time lapse video, try acc averaging, but all future dev will be based on MOG and its superior accuracy and flexibility.[See here](http://docs.opencv.org/trunk/db/d5c/tutorial_py_bg_subtraction.html#gsc.tab=0)
@@ -52,8 +57,6 @@ The accAvg parameter controls the background image (see paper). This background 
 ### Threshold (30)
 This threshold parameter provides a filter to remove small movements. It ranges from 0 (include all movement) to 255 (include no movement). In general, i find that slow moving objects (especially underwater) need lower thresholds (eg. 10), and faster (terrestrial) objects tend to be higher (eg. 100). It also depends on the complexity of the background. 
 
-* ### Expected percentage of frames with motion (decimal 0.01): 
-This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.01 is 1% of frames. The software will attune sensitivity to this level.
 
 ***
 

@@ -60,7 +60,7 @@ For higher frame rates, MOG will be smoother, faster, and more consistent.
 **If user selects ACC**
 ***
 
-* ### Accumulated averaging sensitivity (0.35):
+### Accumulated averaging sensitivity (0.35):
 The accAvg parameter controls the background image (see paper). This background image is created by calculating a running average of the recent frames to represent a new background state for each frame. The weight of more recent frames compared to older frames is set by the accumulated averaging parameter “accAVG” (cv2.accumlateWeighted, (Bradski 2000)). For each frame (src) added the background state, each pixel (x,y) is added to the previous background state. The accAvg parameter controls the degree to which more recent frames contribute more to the new background state (dst) (Eqn 1).
 
 ### Threshold (30)
@@ -74,8 +74,6 @@ This threshold parameter provides a filter to remove small movements. It ranges 
 
 * ### History of Frames for Gaussian (500) *Deprecated*
 The length of history for the updating of background. Higher values incorporate more information and update slower.
-
-
 
 
 ***

@@ -41,6 +41,11 @@ Execute the video.
 
 # Advanced Settings
 
+### Accumulated Averaging [Acc] or Mixture of Gaussian [MOG] background method? (MOG)
+If you have really choppy time lapse video, try acc averaging, but all future dev will be based on MOG and its superior accuracy and flexibility.[See here](http://docs.opencv.org/trunk/db/d5c/tutorial_py_bg_subtraction.html#gsc.tab=0)
+
+For higher frame rates, MOG will be smoother, faster, and more consistent.
+
 ## Burn In (0)
 A delay in starting the motion detection. Often useful to ignore camera setup or deployment. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
 

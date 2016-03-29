@@ -46,7 +46,7 @@ If you have really choppy time lapse video, try acc averaging, but all future de
 
 For higher frame rates, MOG will be smoother, faster, and more consistent.
 
-# Adapt (0.1)
+## Adapt (0.1)
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.1 is 10% of frames. The software will reduce sensitivity if exceeds this level. 
 
 ## Burn In (0)

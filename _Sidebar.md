@@ -1,6 +1,4 @@
-## [Arguments](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/wiki/Arguments)
-
-## [Argument Recommendations](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/wiki/How-to-use-MotionMeerkat:-Parameter-Recommendations)
+## [User Guide](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/wiki/User Guide)
 
 ## [Command Line](https://github.com/bw4sz/OpenCV_HummingbirdsMotion/wiki/Command-Line)
 

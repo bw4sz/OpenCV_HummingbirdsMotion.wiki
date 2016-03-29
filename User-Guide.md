@@ -16,9 +16,6 @@ Will send you to this website.
 ## Submit Issue
 Will send you to github issue tracker.
 
-## Advanced Settings
-Additional arguments, see below.
-
 ## How much background variation?
 The slider changes the amount of background tolerance. Increasing the slider will make MotionMeerkat **less sensitive** to movements in the background, and reduce the number of frames returned. This is accomplished by varying the tolerance threshold in the mixture of Guassian detector. If you'd like more control over the parameter values, use the command line arguments.
 

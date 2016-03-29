@@ -1,3 +1,5 @@
+Version 2.0
+
 # Main Screen
 
 ## Input File or Folder
@@ -18,14 +20,15 @@ Will send you to github issue tracker.
 Additional arguments, see below.
 
 ## How much background variation?
+The slider changes the amount of background tolerance. Increasing the slider will make MotionMeerkat **less sensitive** to movements in the background, and reduce the number of frames returned. This is accomplished by varying the tolerance threshold in the mixture of Guassian detector. If you'd like more control over the parameter values, use the command line arguments.
 
-## How quickly does your organism move
+## How quickly does your organism move?
+The slider changes the speed of background updating. Increasing the slider will make MotionMeerkat **less sensitive** to abrupt changes in the background and reduce the number of frames returned. Be conservative.
 
 ## Minimum Object Size
 This argument is ignored if 'Draw your object size on screen' is selected
 
 ## Draw your object size on screen
-
 The first frame of the video will appear after you press run.
 
 ## Crop area of motion detection

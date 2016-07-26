@@ -1,3 +1,7 @@
+
+**Update:**, since version 2.0, if you want to run the command line arguments, you have to add an extra flag.See (here)[https://groups.google.com/forum/#!topic/kivy-users/nwwZqwrkWqI]
+So python main.py **--** --burnin 1 --scan 2 will set the motionmeerkat args burnin and scan.
+
 ##Available arguments
 
 Please note that to allow piping, the diagnostic plots will be saved, but not shown, when running from command line. The output plot will flash briefly as a side effect.  

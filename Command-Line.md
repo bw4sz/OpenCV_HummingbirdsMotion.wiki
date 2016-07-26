@@ -1,6 +1,10 @@
 
-**Update:**, since version 2.0, if you want to run the command line arguments, you have to add an extra flag.See (here)[https://groups.google.com/forum/#!topic/kivy-users/nwwZqwrkWqI]
-So python main.py **--** --burnin 1 --scan 2 will set the motionmeerkat args burnin and scan.
+**Update:**, since version 2.0, if you want to run the command line arguments, you have to add an extra flag.
+See (here)[https://groups.google.com/forum/#!topic/kivy-users/nwwZqwrkWqI]
+```
+python main.py **--** --burnin 1 --scan 2 
+```
+will set the motionmeerkat args burnin and scan.
 
 ##Available arguments
 

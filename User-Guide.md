@@ -64,6 +64,8 @@ This takes advantage of the fact that the vast majority of events occur in runs,
 Eliminate transient motion objects. Post-processing looks at the distance among frames returned and removes frames whose closest neighbors are more than X seconds away. 
 
 ## Output images as 'frames', 'video' or 'both' ('frames') 
+** Currently defunct ** :-1: The CODECS tend to fail and just write frames. If this is a larger issue for your workflow, please upvote here. https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/31
+
 If both, At the end of the run MotionMeerkat will recombine all the jpegs into a single video file with the same frame rate. This was made by popular demand to interface with other video software like EventMeasure (SEAGIS). I'm still testing 'video' only, to delete the frames, let me know if there are issues with codecs and playing in other media players. The frames still need to be written to file. Please note that choosing video or both will add a bit of time as video is encoded. 
 
 # Getting Started

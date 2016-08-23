@@ -50,6 +50,10 @@ For higher frame rates, MOG will be smoother, faster, and more consistent.
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.1 is 10% of frames. The software will reduce sensitivity if exceeds this level. 
 
 ## Burn In (0)
+
+**Bug report Version 2.0** Burnin may fail:
+https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/32
+
 A delay in starting the motion detection. Often useful to ignore camera setup or deployment. Time is given in minutes. Frames are completely ignored, and are not included in output statistics. 
 
 ## Draw red boxes to highlight motion? (n)

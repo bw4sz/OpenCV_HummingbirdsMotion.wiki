@@ -1,4 +1,4 @@
-Version 2.0
+#Version 2.0
 
 # Main Screen
 
@@ -31,9 +31,12 @@ The smallest size of the contour box to be considered. Expressed in percentage o
 The first frame of the video will appear after you press run. See Minimum Object Size.
 
 ## Crop area of motion detection
-Videos often have a single object that moves consistently throughout the stream. For example, underwater cameras often attract fish by using caged bait, which slowly drifts up and down. These known sources of motion can be excluded by setting a region to ignore. The first window of the video will pop up, and the user can draw using **right click** a rectangle around the area to ignore. After drawing the rectangle, hit ESC to exit the screen. The resulting first frame, with the excluded area indicated with a white box, will flash briefly. Don't worry, the output image will still have the whole frame, but any movement inside the excluded area will be ignored! The first frame of the video will appear after you press run.
+Videos often have a single object that moves consistently throughout the stream. For example, underwater cameras often attract fish by using caged bait, which slowly drifts up and down. These known sources of motion can be excluded by setting a region to ignore. The first window of the video will pop up, and the user can draw using **right click** a rectangle around the area to ignore. After drawing the rectangle, hit ESC to exit the screen. The resulting first frame, with the excluded area indicated with a white box, will flash briefly. Don't worry, the output image will still have the whole frame, but any movement inside the excluded area will be ignored! The first frame of the video will appear after you press run. If you are running a burn in (delay motion detection), the first frame is the first frame after the delay. It may take a moment to pop up.
 
-*This option only works if you select the top left corner first and then drag to bottom right.*
+Please note
+* This option only works if you select the top left corner first and then drag to bottom right.
+* Currently only the last box drawn is saved. 
+* The entire frame will still be returned, but the detector will only look inside the area you selected.
 
 ## Run
 
@@ -49,7 +52,7 @@ For higher frame rates, MOG will be smoother, faster, and more consistent.
 ## Adapt (0.1)
 This the ratio of frames expected to have motion events for adaptive averaging. Value expressed as a ratio, so 0.1 is 10% of frames. The software will reduce sensitivity if exceeds this level. 
 
-## Burn In (0)
+## Delay Motion Detection - Burn In (0)
 
 **Bug report Version 2.0** Burnin may fail:
 https://github.com/bw4sz/OpenCV_HummingbirdsMotion/issues/32

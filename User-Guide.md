@@ -31,7 +31,8 @@ The smallest size of the contour box to be considered. Expressed in percentage o
 The first frame of the video will appear after you press run. See Minimum Object Size.
 
 ## Crop area of motion detection
-Videos often have a single object that moves consistently throughout the stream. For example, underwater cameras often attract fish by using caged bait, which slowly drifts up and down. These known sources of motion can be excluded by setting a region to ignore. The first window of the video will pop up, and the user can draw using **right click** a rectangle around the area to ignore. After drawing the rectangle, hit ESC to exit the screen. The resulting first frame, with the excluded area indicated with a white box, will flash briefly. Don't worry, the output image will still have the whole frame, but any movement inside the excluded area will be ignored! The first frame of the video will appear after you press run. If you are running a burn in (delay motion detection), the first frame is the first frame after the delay. It may take a moment to pop up.
+
+Draw a blue box for a restricted area of motion detection. Anywhere outside the box, the detector will ignore movement.If set, the first window of the video will pop up, and the user can draw using **right click** a rectangle around the area to include. After drawing the rectangle, hit ESC to exit the screen. The resulting first frame, with the excluded area indicated with a white box, will flash briefly. Don't worry, the output image will still have the whole frame, but any movement outside the excluded area will be ignored! If you are running a burn in (delay motion detection), the first frame is the first frame after the delay. It may take a moment to pop up.
 
 Please note
 * This option only works if you select the top left corner first and then drag to bottom right.

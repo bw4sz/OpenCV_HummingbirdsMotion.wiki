@@ -1,10 +1,17 @@
+MotionMeerkat can be run in command line. For those who installed the executable (windows)
 
-**Update:**, since version 2.0, if you want to run the command line arguments, you have to add an extra flag.
-See [here](https://groups.google.com/forum/#!topic/kivy-users/nwwZqwrkWqI)
+For example to run the default video, but drawing red boxes for motion
 ```
-python main.py -- --burnin 1 --scan 2 
+main.exe --todraw
 ```
-will set the Motionmeerkat args burnin and scan.
+
+Will bypass the GUI.
+
+For those cloning the git repo, and did not install the windows version, the main entry point is main.py. The same example:
+
+```
+python main.py --todraw
+```
 
 ##Available arguments
 

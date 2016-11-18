@@ -1,11 +1,13 @@
-#Version 2.0
+#Version 2.0.2
+
+11/18/2016
 
 # Main Screen
 
 ## Input File or Folder
 When you run MotionMeerkat a GUI will boot and allow the user to input settings. Please type your input file into the text box. If you are running a series of videos, supply the directory and MotionMeerkat will loop through all valid video files in the folder. Similarly for pictures, supply the directory, and MotionMeerkat will find valid picture file types. Remember that pictures need to named chronologically. All versions of MotionMeerkat come with a default file to test performance. Simply leave the input field as it is, and hit 'Run' to run all defaults.
 
-MotionMeerkat will check if your path is valid. Once you have type a path, hit enter, or click anywhere else in the screen. If the path is invalid, the box will turn red. 
+MotionMeerkat will check if your path is valid. Once you have typed a file path, hit enter, or click anywhere else in the screen. If the path is invalid, the box will turn red. 
 
 ## Output Location
 The output directory is where the frames of interest will be stored.
@@ -17,21 +19,20 @@ Will send you to this website.
 Will send you to github issue tracker.
 
 ## How much background variation?
-The slider changes the amount of background tolerance. Increasing the slider will make MotionMeerkat **less sensitive** to movements in the background, and reduce the number of frames returned. This is accomplished by varying the tolerance threshold in the mixture of Guassian detector. If you'd like more control over the parameter values, use the command line arguments.
+The slider changes the amount of background tolerance. Increasing the slider will make MotionMeerkat **less sensitive** to movements in the background, and **reduce the number of frames returned**. This is accomplished by varying the tolerance threshold in the mixture of Gaussian detector. If you'd like more control over the parameter values, use the command line arguments.
 
-The slide controls the mixture of Gaussion learning rate. The true value (hidden from the user) ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.2, unless that is alot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects, and learning too fast, such that little changes become part of the background. For example, if the rate is too high, a twig moving will be caught as it **returns** to its original location. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
+The slide controls the mixture of Gaussion learning rate. The true value (hidden from the user) ranges from 0 (no learning) to 1. At 0, the background mask never changes. This is only appropriate for laboratory settings. In my experience, even very windy videos can be run with a learning rate of around 0.15. For underwater videos, a lower learning rate of 0.05 may be more appropriate. I would not suggest higher than 0.2, unless that is a lot of background noise and your object moves very fast. As the learning rate increases, you run the risk of missing slow moving objects, and learning too fast, such that little changes become part of the background. For example, if the rate is too high, a twig moving will be caught as it **returns** to its original location. Want to learn more, [read here](http://www.ai.mit.edu/projects/vsam/Publications/stauffer_cvpr98_track.pdf).
 
 ## How quickly does your organism move?
-The slider changes the speed of background updating. Increasing the slider will make MotionMeerkat **less sensitive** to abrupt changes in the background and reduce the number of frames returned. Be conservative.
+The slider changes the speed of background updating. Increasing the slider will make MotionMeerkat **less sensitive** to abrupt changes in the background and **reduce the number of frames returned**. Be conservative.
 
 ## Minimum Object Size
-The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=.1 says disregard any motion contour that has an area smaller than .1 % of the frame. This filter helps removed small pixel movements. It should be increased slowly. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter, increase slowly. This argument is ignored if 'Draw your object size on screen' is selected.
+The smallest size of the contour box to be considered. Expressed in percentage of the total frame. For example, minSIZE=10 says disregard any motion contour that has an area smaller than  10% of the frame. This filter helps remove small pixel movements. It should be increased slowly. Higher values remove contour objects which do not meet the minimum size. Users often overdo this parameter, increase slowly. In my experience, minimum size of movement should almost always be less than 2%, your entire object is not moving every frame. This argument is ignored if 'Draw your object size on screen' is selected.
 
 ## Draw your object size on screen
 The first frame of the video will appear after you press run. See Minimum Object Size.
 
 ## Crop area of motion detection
-
 Draw a blue box for a restricted area of motion detection. Anywhere outside the box, the detector will ignore movement.If set, the first window of the video will pop up, and the user can draw using **right click** a rectangle around the area to include. After drawing the rectangle, hit ESC to exit the screen. The resulting first frame, with the excluded area indicated with a white box, will flash briefly. Don't worry, the output image will still have the whole frame, but any movement outside the excluded area will be ignored! If you are running a burn in (delay motion detection), the first frame is the first frame after the delay. It may take a moment to pop up.
 
 Please note

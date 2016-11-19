@@ -13,6 +13,14 @@ For those cloning the git repo, and did not install the windows version, the mai
 python main.py --todraw
 ```
 
+I highly recommend running the command line with the -u flag to flush the stderout and see the print statements as they run. 
+
+```
+python -u main.py --todraw
+```
+
+This way you will see the progress during long videos.
+
 ##Available arguments
 
 Please note that to allow piping, the diagnostic plots will be saved, but not shown, when running from command line. The output plot will flash briefly as a side effect.  
